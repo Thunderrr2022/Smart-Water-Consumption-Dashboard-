@@ -1,0 +1,13 @@
+# Node
+backend/node_modules/
+backend/.env
+
+# Python
+ml-service/.venv/
+ml-service/__pycache__/
+
+# Mac
+.DS_Store
+
+# Logs
+**/*.log
